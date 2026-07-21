@@ -1,0 +1,60 @@
+let message = "";
+
+
+function showPage(id){
+
+    document.querySelectorAll(".page")
+    .forEach(page=>{
+        page.classList.remove("active");
+    });
+
+
+    document.getElementById(id)
+    .classList.add("active");
+
+}
+
+
+
+function openWrite(){
+
+    showPage("write");
+
+}
+
+
+
+function sendCard(){
+
+    message =
+    document.getElementById("message")
+    .value;
+
+
+    showPage("sent");
+
+}
+
+
+
+function receiveCard(){
+
+    document.getElementById("showMessage")
+    .innerText = message;
+
+
+    showPage("receive");
+
+}
+
+
+
+function saveCard(){
+
+    document.getElementById("savedMessage")
+    .innerText = message;
+
+
+    showPage("book");
+
+}

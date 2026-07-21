@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Between Us</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- 首页 -->
+    <section id="home" class="page active">
+
+        <div class="weather">☼</div>
+
+        <div class="mailbox">
+            <div class="mailbox-body">
+                ✉
+            </div>
+        </div>
+
+        <button onclick="openWrite()">
+            write a card
+        </button>
+
+    </section>
+
+
+    <!-- 写卡片 -->
+    <section id="write" class="page">
+
+        <div class="card">
+
+            <textarea 
+            id="message"
+            placeholder="write something..."></textarea>
+
+
+            <button class="send"
+            onclick="sendCard()">
+                send
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- 寄出 -->
+    <section id="sent" class="page">
+
+        <div class="mailbox animate">
+            ✉
+        </div>
+
+        <p>
+            Sent.<br>
+            Waiting for you.
+        </p>
+
+        <button onclick="receiveCard()">
+            open mailbox
+        </button>
+
+    </section>
+
+
+    <!-- 收到卡片 -->
+    <section id="receive" class="page">
+
+        <div class="card floating">
+
+            <div id="showMessage"></div>
+
+        </div>
+
+
+        <button onclick="saveCard()">
+            put into card book
+        </button>
+
+    </section>
+
+
+    <!-- 收藏 -->
+    <section id="book" class="page">
+
+        <h2>
+            Card Book
+        </h2>
+
+        <div class="saved-card">
+
+            <div id="savedMessage"></div>
+
+        </div>
+
+    </section>
+
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
